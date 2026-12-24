@@ -27,10 +27,9 @@
 
 <img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Developer Coding Animation" width="350" />
 
-- **Engineering** — Mobile and web applications built with Flutter, Kotlin, TypeScript, and Tailwind CSS.
-- **UX Design** — Wireframing, prototyping, and Material Design systems in Figma.
-- **Infrastructure** — Network routing, fiber & microwave deployments, and ESP32 IoT systems.
-- **Location** — Kampala, Uganda.
+- **Engineering**  Mobile and web applications built with Flutter, Kotlin, TypeScript, and Tailwind CSS.
+- **UX Design**  Wireframing, prototyping, and Material Design systems in Figma.
+- **Infrastructure**  Network routing, fiber & microwave deployments, and ESP32 IoT systems.
 
 <br clear="both" />
 
