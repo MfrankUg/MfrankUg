@@ -49,9 +49,7 @@
   <img src="https://img.shields.io/badge/Fiber_%26_Microwave_RF-161b22?style=flat-square&logoColor=f0f6fc" alt="Fiber and Microwave RF" />
 </p>
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Divider" width="100%" />
-</p>
+---
 
 ### Metrics
 
