@@ -29,7 +29,7 @@
 
 - **Engineering**  Mobile and web applications built with Flutter, Kotlin, TypeScript, and Tailwind CSS.
 - **UX Design**  Wireframing, prototyping, and Material Design systems in Figma.
-- **Infrastructure**  Network routing, fiber & microwave deployments, and ESP32 IoT systems.
+- **Infrastructure**  Network routing, fiber & microwave deployments, and IoT systems.
 
 <br clear="both" />
 
