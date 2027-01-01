@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&height=34&lines=Building+connected+systems+from+hardware+to+interface;Flutter+%7C+Kotlin+%7C+TypeScript+%7C+Tailwind+CSS;UX+Design+%7C+Network+Infrastructure+%7C+ESP32+IoT" alt="Terminal Tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&height=34&lines=Building+connected+systems+from+hardware+to+interface;Flutter+%7C+Kotlin+%7C+TypeScript+%7C+Tailwind+CSS;UX+Design+%7C+Network+Infrastructure+%7C+IoT" alt="Terminal Tagline" />
 </p>
 
 <p align="center">
